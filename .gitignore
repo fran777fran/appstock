@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Build / artefactos
+dist/
+*.log
+
+# Secretos y estado local del CLI de Shopify
+.env
+.env.*
+!.env.example
+.shopify/
+
+# Sistema
+.DS_Store
+Thumbs.db

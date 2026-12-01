@@ -1,0 +1,25 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+name = "Creador de Packs"
+handle = "creador-de-packs"
+client_id = "23ec10c4d7b87ad904f49718e79f5630"
+application_url = "https://shopify.dev/apps/default-app-home"
+embedded = true
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_products,read_inventory,write_products"
+
+[access.admin]
+embedded_app_direct_api_access = true
+direct_api_mode = "online"
+
+[webhooks]
+api_version = "2027-01"
+
+[auth]
+redirect_urls = [ "https://shopify.dev/apps/default-app-home/api/auth" ]
+
+[build]
+include_config_on_deploy = true
+automatically_update_urls_on_dev = true

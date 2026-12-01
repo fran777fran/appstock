@@ -1,0 +1,13 @@
+{
+  "name": "creador-de-packs",
+  "private": true,
+  "version": "1.0.0",
+  "description": "App interna (extension-only) para crear packs/bundles en Shopify, embebida en el admin y sin backend.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "shopify app dev",
+    "deploy": "shopify app deploy",
+    "config:link": "shopify app config link",
+    "generate:extension": "shopify app generate extension"
+  }
+}

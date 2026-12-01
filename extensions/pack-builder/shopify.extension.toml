@@ -1,0 +1,23 @@
+# =====================================================================
+#  Extensión "pack-builder" — App Home UI extension
+#  Renderiza la página principal de la app, EMBEBIDA en el admin y
+#  alojada por Shopify (sin backend).
+#
+#  NOTA: el CLI añadirá un campo `uid` automáticamente la primera vez
+#  que ejecutes `shopify app dev` / `shopify app deploy`. No lo pongas
+#  a mano.
+# =====================================================================
+
+api_version = "2026-10"
+
+[[extensions]]
+name = "Creador de Packs"
+handle = "pack-builder"
+uid = "a05b45d9-4241-2c0f-2505-691002753bbfaf22660b"
+type = "ui_extension"
+description = "Monta packs (bundles) sobre el catálogo: selecciona componentes, valida el stock factible y crea el bundle nativo."
+
+[[extensions.targeting]]
+# Punto de entrada de la página de App Home.
+module = "./src/AppHome.tsx"
+target = "admin.app.home.render"
